@@ -24,5 +24,6 @@ Air-Gap is a computer vision-based tool that allows you to control your PC using
    ```bash
    python mouse.py
    ```
+⚠️ This project has a newer version — see [AirGap V2](https://github.com/miidhunraj/AirGap_V2.git)
 
 ⭐ *If you like this project, consider giving it a star on GitHub!*

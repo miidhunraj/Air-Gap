@@ -1,29 +1,75 @@
-# Air-Gap : Gesture Based Virtual Mouse
+# Air-Gap — Gesture-Based Virtual Mouse
 
-Air-Gap is a computer vision-based tool that allows you to control your PC using hand gestures. Built with Python, OpenCV, and MediaPipe, it transforms your webcam into a spatial controller.
+**Control your computer with hand gestures using your webcam.**
 
-## ✨ Features
-* **Smooth Mouse Control:** Real-time cursor movement with configurable smoothening.
-* **Smart Clicking:** Single, double-click, and right-left click support.
-* **Drag & Drop:** Pinch and hold thumb/index for >1s to grab windows or files.
-* **Virtual Scroll:** Pinch index and middle fingers together to enter scroll mode.
-* **Dynamic Sensitivity:** Use **Up/Down arrows** to adjust responsiveness in real-time.
+Air-Gap is a computer vision-based virtual mouse that allows you to interact with your PC through real-time hand gestures. Built using Python, OpenCV, and MediaPipe, it transforms your webcam into a gesture-controlled interface for navigating your computer without a physical mouse.
 
-🔗[userreport](https://drive.google.com/file/d/1k3ofIl1dK-IvegW4lSkFldC-CFK7G4Ak/view?usp=sharing)
-## ⬇️ Installation
+## Features
 
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/miidhunraj/Air-Gap.git
-   
-2. Install dependencies:
-   ```bash
-    pip install -r requirements.txt
-   ```
-3. Run the script:
-   ```bash
-   python mouse.py
-   ```
-⚠️ This project has a newer version — see [AirGap V2](https://github.com/miidhunraj/AirGap_V2.git)
+- **Smooth Mouse Control:** Move the cursor in real time with configurable smoothening.
+- **Smart Clicking:** Supports single-click, double-click, and right/left-click actions.
+- **Drag & Drop:** Pinch and hold your thumb and index finger for more than one second to grab windows or files.
+- **Virtual Scrolling:** Pinch your index and middle fingers together to activate scroll mode.
+- **Dynamic Sensitivity:** Adjust cursor responsiveness in real time using the **Up and Down arrow keys**.
 
-⭐ *If you like this project, consider giving it a star on GitHub!*
+## Technology Stack
+
+- Python
+- OpenCV
+- MediaPipe
+
+## Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/miidhunraj/Air-Gap.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd Air-Gap
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run the Application
+
+```bash
+python mouse.py
+```
+
+Make sure your webcam is connected and accessible before launching the application.
+
+## User Report
+
+For additional information and project documentation:
+
+[View User Report](https://drive.google.com/file/d/1k3ofIl1dK-IvegW4lSkFldC-CFK7G4Ak/view?usp=sharing)
+
+## Latest Version
+
+This repository contains an earlier version of the project.
+
+**A newer version is available:**
+
+[AirGap V2 — GitHub Repository](https://github.com/miidhunraj/AirGap_V2)
+
+## Contributing
+
+Suggestions, improvements, and contributions are welcome. Feel free to explore the project and share your feedback.
+
+## Author
+
+**Midhun Raj**
+
+- GitHub: [@miidhunraj](https://github.com/miidhunraj)
+
+---
+
+If you find this project interesting, consider giving the repository a star on GitHub!

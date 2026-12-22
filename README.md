@@ -52,13 +52,9 @@ For additional information and project documentation:
 
 [View User Report](https://drive.google.com/file/d/1k3ofIl1dK-IvegW4lSkFldC-CFK7G4Ak/view?usp=sharing)
 
-## Latest Version
+## Related project
 
-This repository contains an earlier version of the project.
-
-**A newer version is available:**
-
-[AirGap V2 — GitHub Repository](https://github.com/miidhunraj/AirGap_V2)
+This repository uses a webcam to translate hand gestures into mouse input. For phone-based control over Wi-Fi, see [AirGap Connect](https://github.com/miidhunraj/AirGap_V2). The two projects use different input methods.
 
 ## Contributing
 
